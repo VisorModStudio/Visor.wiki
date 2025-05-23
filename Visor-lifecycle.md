@@ -40,7 +40,6 @@ State is updated at the beginning of mc game loop
 1. **Initialization**  
    - On startup, after mc resources are loaded, attempt to initialize VR.
    - If successful, set `VR_INITIALIZED = true`.
-   - On failure, changes Play Mode to VR_DISABLED
 
 2. **Activation**  
    - When `VR_INITIALIZED == true` _and_ HMD has been put on, set `VR_ACTIVE = true`.
