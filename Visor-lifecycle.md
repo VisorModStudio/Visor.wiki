@@ -38,7 +38,7 @@ Three Boolean flags control runtime behavior:
 State is updated at the beginning of mc game loop
 
 1. **Initialization**  
-   - On startup, after mc resources are loaded (unless in `VR_DISABLED`), attempt to initialize VR.
+   - On startup, after mc resources are loaded (unless in `VR_DISABLED` play mode), attempt to initialize VR.
    - If successful, set `VR_INITIALIZED = true`.
    - On failure, changed Play Mode to DISABLED
 
