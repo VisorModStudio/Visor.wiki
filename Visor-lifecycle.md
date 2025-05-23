@@ -38,22 +38,36 @@ Three Boolean flags control runtime behavior:
 State is updated at the beginning of mc game loop
 
 1. **Initialization**  
+
    - On startup, after mc resources are loaded, attempt to initialize VR.
+
    - If successful, set `VR_INITIALIZED = true`.
 
+   - If in `VR_DISABLED` play mode, never initializes
+
 2. **Activation**  
-   - When `VR_INITIALIZED == true` _and_ HMD has been put on, set `VR_ACTIVE = true`.
+
+   - When `VR_INITIALIZED == true` _and_ HMD has been put on, prepares game for VR and set `VR_ACTIVE = true`.
+
    - If HMD has been taken off while on server not supporting vanilla, the VR_ACTIVE stays true
+
    - If in VR_WORLD_ONLY play mode, set `VR_ACTIVE = true` only in world 
 
 3. **Focus**  
+
    - While `VR_ACTIVE == true`, monitor for system/menu overlays.  
+
    - If the user opens any non-game UI (pause menu, Steam overlay, etc.), set `VR_FOCUSED = false`.  
+
    - When the game view regains focus, set `VR_FOCUSED = true`.  
 
 4. **When VR has thrown an error**
+
    - If the player is in-world, leaves it
+
    - VR session is destroyed, set `VR_INITIALIZED = false`
+
    - VR Play Mode changes to `VR_DISABLED`
+
    - Shows VR error screen
 
