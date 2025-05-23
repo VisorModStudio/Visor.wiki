@@ -1,4 +1,11 @@
-## Visor Play Modes
+
+## Contents
+
+. https://github.com/Phoenix-Ra/Visor/wiki#play-modes[Play Modes]
+. https://github.com/Phoenix-Ra/Visor/wiki#lifecycle[Lifecycle]
+
+
+## Play Modes
 
 Visor supports 3 play modes.
 Each mode controls whether the VR session is initialized and when VR is rendered
@@ -23,7 +30,7 @@ Each mode controls whether the VR session is initialized and when VR is rendered
   - Modifies only rendering of _remote_ VR players (if connected to server supporting Visor through mod or plugin) 
 
 
-## VR Lifecycle
+## Lifecycle
 
 Three Boolean flags control runtime behavior:
 
