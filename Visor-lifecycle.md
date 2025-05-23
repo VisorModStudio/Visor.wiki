@@ -1,7 +1,7 @@
 ## Visor Play Modes
 
 Visor supports 3 play modes.
-Each mode controls whether the VR session is initialized and when VR is rendered, i.e. active
+Each mode controls whether the VR session is initialized and when VR is rendered
 
 
 #### VR_ENABLED _(default)_
