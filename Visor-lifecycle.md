@@ -51,7 +51,7 @@ State is updated at the beginning of mc game loop
    - If the user opens any non-game UI (pause menu, Steam overlay, etc.), set `VR_FOCUSED = false`.  
    - When the game view regains focus, set `VR_FOCUSED = true`.  
 
-4. **If VR has thrown an error**
+4. **When VR has thrown an error**
    - If the player is in-world, leaves it
    - VR session is destroyed, set `VR_INITIALIZED = false`
    - VR Play Mode changes to DISABLED
