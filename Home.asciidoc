@@ -12,7 +12,7 @@
 
 == What is Visor?
 
-Visor is a mod for Minecraft Java, designed to work with popular mod loaders, that brings the full Minecraft experience into Virtual Reality (VR).
+Visor is an open-source mod for Minecraft Java Edition, designed to work with popular mod loaders, that brings the full Minecraft experience into Virtual Reality (VR).
 
 VR is run through OpenXR, which allows you to play from any VR runtime supporting OpenXR, including SteamVR.
 
