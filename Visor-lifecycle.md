@@ -2,7 +2,7 @@
 ## Contents
 1. [Play Modes](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle#play-modes)
 2. [Lifecycle](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle#lifecycle)
-
+3. [Addon Development](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle#addon-development)
 
 ## Play Modes
 
@@ -73,3 +73,15 @@ State is updated at the beginning of mc game loop
 
    - Shows VR error screen
 
+## Addon Development
+
+You should avoid any modifications of Visor Lifecycle to not risk the instability and issues with other addons
+
+#### How to use
+Make sure your addon check whether VR is currently active/focused to run your logic 
+if you are doing something outside of extendable Visor elements scope.
+
+It is especially important when you use mixin to modify minecraft for VR or your mod initially is created for vanilla minecraft and you want to 
+add support for VR.
+
+For extendable Visor elements, you won't need that mostly. Unless you want to have your logic active when VR_FOCUSED true
