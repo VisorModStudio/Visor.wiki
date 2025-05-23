@@ -51,7 +51,7 @@ State is updated at the beginning of mc game loop
 
    - If HMD has been taken off while on server not supporting vanilla, the VR_ACTIVE stays true
 
-   - If in VR_WORLD_ONLY play mode, set `VR_ACTIVE = true` only in world 
+   - If in VR_WORLD_ONLY play mode, set activates only in world 
 
 3. **Focus**  
 
