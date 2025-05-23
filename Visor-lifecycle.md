@@ -30,7 +30,7 @@ Three Boolean flags control runtime behavior:
 | Flag            | `true` means…                                                                                                                              | `false` means…                                                                                                                         |
 | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | `VR_INITIALIZED` | VR session has been successfully created and is ready for rendering                                                                     | No VR session is available; VR cannot render                                                                                             |
-| `VR_ACTIVE`      | VR is rendering                                                                                                | Rendering falls back to vanilla (unless the server disabled vanilla support).                                                             |
+| `VR_ACTIVE`      | VR is rendering                                                                                                | Rendering falls back to vanilla                                                             |
 | `VR_FOCUSED`     | VR is fully functional                                                            | In-game menu overlay is shown and non-essential VR visuals are disabled to save performance.                                            |
 
 
