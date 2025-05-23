@@ -1,5 +1,5 @@
 * https://github.com/Phoenix-Ra/Visor/wiki[**Home**]
 
-* **For Players**
+* https://github.com/Phoenix-Ra/Visor/wiki/For-Players[**For Players**]
 
-* **For Developers**
+* https://github.com/Phoenix-Ra/Visor/wiki/For-Players[**For Developers**]
