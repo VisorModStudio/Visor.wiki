@@ -5,7 +5,7 @@
 == Contents
 
 . https://github.com/Phoenix-Ra/Visor/wiki#what-is-visor[What is Visor?]
-. https://github.com/Phoenix-Ra/Visor/wiki#why-visor[Why Visor?]
+. https://github.com/Phoenix-Ra/Visor/wiki#why-use-visor[Why use Visor?]
 . https://github.com/Phoenix-Ra/Visor/wiki#project-principles[Project Principles]
 . https://github.com/Phoenix-Ra/Visor/wiki#current-state[Current State]
 . https://github.com/Phoenix-Ra/Visor/wiki#plans[Plans]
