@@ -1,21 +1,31 @@
 ## Visor Play Modes
 
-Visor supports three play modes.
+Visor supports 3 play modes.
 Each mode controls whether the VR session is initialized and when VR is rendered, i.e. active
 
 
+#### VR_ENABLED _(default)_
+- **Behavior**  
+  - VR session is initialized on startup, and is playable from main menu 
+  - Require VR runtime & hardware
 
-### 1. VR_DISABLED
+#### VR_WORLD_ONLY
+
+- **Behavior** 
+  - VR session is initialized same as VR_ENABLED, but is playable only in world
+  - Require VR runtime & hardware
+
+#### VR_DISABLED
 
 - **Behavior**  
-  - VR session never ininitialized
-  - Can be played without VR runtime/hardware
-  - Modifies only rendering of _remote_ VR players (if connected to server supporting Visor through mod or plugin)
+  - VR session never ininitialize
+  - Does not require VR runtime & hardware
+  - Modifies only rendering of _remote_ VR players (if connected to server supporting Visor through mod or plugin) 
 
 
-### 2. VR_ENABLED _(default)_
+## VR Lifecycle
 
-The full VR subsystem is available. Three Boolean flags control runtime behavior:
+Three Boolean flags control runtime behavior:
 
 | Flag            | `true` means…                                                                                                                              | `false` means…                                                                                                                         |
 | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
@@ -24,27 +34,27 @@ The full VR subsystem is available. Three Boolean flags control runtime behavior
 | `VR_FOCUSED`     | VR is fully functional                                                            | In-game menu overlay is shown and non-essential VR visuals are disabled to save performance.                                            |
 
 
-#### Lifecycle
+#### Runtime
+State is updated at the beginning of mc game loop
 
 1. **Initialization**  
-   - On startup (unless in `VR_DISABLED`), attempt to create the XR session.  
-   - If successful, set `VR_INITIALIZED = true`.  
+   - On startup, after mc resources are loaded (unless in `VR_DISABLED`), attempt to initialize VR.
+   - If successful, set `VR_INITIALIZED = true`.
+   - On failure, changed Play Mode to DISABLED
 
 2. **Activation**  
-   - When `VR_INITIALIZED == true` _and_ the user dons the HMD, set `VR_ACTIVE = true`.  
-   - If the HMD is removed (or the server prohibits vanilla fallback), set `VR_ACTIVE = false`.  
+   - When `VR_INITIALIZED == true` _and_ HMD has been put on, set `VR_ACTIVE = true`.
+   - If HMD has been taken off while on server not supporting vanilla, the VR_ACTIVE stays true
+   - If in VR_WORLD_ONLY play mode, set `VR_ACTIVE = true` only in world 
 
 3. **Focus**  
    - While `VR_ACTIVE == true`, monitor for system/menu overlays.  
    - If the user opens any non-game UI (pause menu, Steam overlay, etc.), set `VR_FOCUSED = false`.  
    - When the game view regains focus, set `VR_FOCUSED = true`.  
 
-
-### 3. VR_WORLD_ONLY
-
-- **Description**  
-  The VR session is initialized at client startup, but remains **inactive** until the player joins a world.
-- **Behavior**  
-  - On startup, set `isInitialized = true`.  
-  - Keep `isActive = false` until the client enters a world/level.  
+4. **If VR has thrown an error**
+   - If the player is in-world, leaves it
+   - VR session is destroyed, set `VR_INITIALIZED = false`
+   - VR Play Mode changes to DISABLED
+   - Shows VR error screen
 
