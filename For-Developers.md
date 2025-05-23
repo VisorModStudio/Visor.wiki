@@ -2,7 +2,7 @@
 
 ## Addon development
 
-1. [How to create an addon](https://github.com/Phoenix-Ra/AtumVR/wiki/For-developers#getting-started)
+1. [How to create an addon](https://github.com/Phoenix-Ra/Visor/wiki/How-to-create-an-addon)
 2. [Addon Examples](https://github.com/Phoenix-Ra/AtumVR/wiki/For-developers#modifiable-parts)
 
 ## Visor functionality
