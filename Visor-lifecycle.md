@@ -1,7 +1,7 @@
 
 ## Contents
-1. [Play Modes](https://github.com/Phoenix-Ra/Visor/wiki#play-modes)
-2. [Lifecycle](https://github.com/Phoenix-Ra/Visor/wiki#lifecycle)
+1. [Play Modes](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle#play-modes)
+2. [Lifecycle](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle#lifecycle)
 
 
 ## Play Modes
