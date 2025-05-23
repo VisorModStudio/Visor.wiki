@@ -55,11 +55,7 @@ State is updated at the beginning of mc game loop
 
 3. **Focus**  
 
-   - While `VR_ACTIVE == true`, monitor for system/menu overlays.  
-
-   - If the user opens any non-game UI (pause menu, Steam overlay, etc.), set `VR_FOCUSED = false`.  
-
-   - When the game view regains focus, set `VR_FOCUSED = true`.  
+   - When `VR_ACTIVE == true` and VR session is focused, set `VR_FOCUSED = true'
 
 4. **When VR has thrown an error**
 
