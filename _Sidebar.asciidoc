@@ -1,5 +1,5 @@
-* Home
+* https://github.com/Phoenix-Ra/Visor/wiki[**Home**]
 
-* For Players
+* **For Players**
 
-* For Developers
+* **For Developers**
