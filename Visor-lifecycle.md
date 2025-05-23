@@ -54,6 +54,6 @@ State is updated at the beginning of mc game loop
 4. **When VR has thrown an error**
    - If the player is in-world, leaves it
    - VR session is destroyed, set `VR_INITIALIZED = false`
-   - VR Play Mode changes to DISABLED
+   - VR Play Mode changes to `VR_DISABLED`
    - Shows VR error screen
 
