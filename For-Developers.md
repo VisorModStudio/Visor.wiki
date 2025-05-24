@@ -6,6 +6,6 @@
 
 - [Addon examples](https://github.com/Phoenix-Ra/Visor/wiki/Addon-examples)
 
-## How it works
+## How Visor works
 - [Visor Lifecycle](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
-- [Visor Rendering pipeline](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
+- [Visor Rendering basics](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
