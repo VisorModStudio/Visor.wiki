@@ -1,84 +1,72 @@
-
 ## Contents
-1. [Play Modes](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle#play-modes)
-2. [Lifecycle](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle#lifecycle)
-3. [Addon Development](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle#addon-development)
+1. [Play Modes](#play-modes)  
+2. [Lifecycle](#lifecycle)  
+3. [Addon Development](#addon-development)  
 
-## Play Modes
+### Play Modes
 
-Visor supports 3 play modes.
-Each mode controls whether the VR session is initialized and when VR is rendered
-
+Visor supports three play-modes. Each mode controls whether the VR session is initialized and when VR rendering occurs.
 
 #### VR_ENABLED _(default)_
 - **Behavior**  
-  - VR session is initialized on startup, and is playable from main menu 
-  - Require VR runtime & hardware
+  - VR session initializes on startup and is playable from the main menu.  
+  - Requires a VR runtime & hardware.
 
 #### VR_WORLD_ONLY
-
-- **Behavior** 
-  - VR session is initialized same as VR_ENABLED, but is playable only in world
-  - Require VR runtime & hardware
+- **Behavior**  
+  - VR session initializes on startup but is playable only once you’re **in-world**.  
+  - Requires a VR runtime & hardware.
 
 #### VR_DISABLED
-
 - **Behavior**  
-  - VR session never ininitialize
-  - Does not require VR runtime & hardware
-  - Modifies only rendering of _remote_ VR players (if connected to server supporting Visor through mod or plugin) 
+  - VR session never initializes.  
+  - Does **not** require VR runtime or hardware.  
+  - Only modifies rendering of **remote** VR players (if connected to a server/plugin supporting Visor).
 
 
-## Lifecycle
+### Lifecycle
 
-Three Boolean flags control runtime behavior:
+#### Flags
 
-| Flag            | `true` means…                                                                                                                              | `false` means…                                                                                                                         |
-| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| `VR_INITIALIZED` | VR session has been successfully created and is ready for rendering                                                                     | No VR session is available; VR cannot render                                                                                             |
-| `VR_ACTIVE`      | VR is rendering                                                                                                | Rendering falls back to vanilla                                                             |
-| `VR_FOCUSED`     | VR is fully functional                                                            | In-game menu overlay is shown and non-essential VR visuals are disabled to save performance.                                            |
-
+| Flag               | `true` means                             | `false` means                                                    |
+|--------------------|------------------------------------------|------------------------------------------------------------------|
+| `VR_INITIALIZED`   | VR session has been created and is ready | No VR session is available; VR cannot render                     |
+| `VR_ACTIVE`        | VR is currently rendering                | Rendering falls back to vanilla                                  |
+| `VR_FOCUSED`       | VR is fully functional                   | In-game menu overlay shows; non-essential VR visuals disabled    |
 
 #### Runtime
-State is updated at the beginning of mc game loop
+
+State is updated at the start of each MC game loop:
 
 1. **Initialization**  
-
-   - On startup, after mc resources are loaded, attempt to initialize VR.
-
-   - If successful, set `VR_INITIALIZED = true`.
-
-   - If in `VR_DISABLED` play mode, never initializes
+   - After MC resources finish loading, attempt to initialize VR.  
+   - If **successful**, set `VR_INITIALIZED = true`.  
+   - If in **VR_DISABLED** mode, skip initialization entirely.
 
 2. **Activation**  
-
-   - When `VR_INITIALIZED == true` _and_ HMD has been put on, prepares game for VR and set `VR_ACTIVE = true`.
-
-   - If HMD has been taken off while on server not supporting vanilla, the VR_ACTIVE stays true
-
-   - If in `VR_WORLD_ONLY` play mode, activates only in world 
+   - When `VR_INITIALIZED == true` **and** the HMD is put on, prepare the game for VR and set `VR_ACTIVE = true`.  
+   - **Edge case:** If you remove the HMD on a non-vanilla server, `VR_ACTIVE` remains `true`.  
+   - In **VR_WORLD_ONLY** mode, activation only occurs once you’re in-world.
 
 3. **Focus**  
+   - When `VR_ACTIVE == true` **and** the VR session window has focus, set `VR_FOCUSED = true`.
 
-   - When `VR_ACTIVE == true` and VR session is focused, set `VR_FOCUSED = true'
+#### Error Handling
 
-4. **When VR has thrown an error**
+When VR throws an error at any point:  
+1. If the player is in-world, leave the world.  
+2. Destroy the VR session and set `VR_INITIALIZED = false`.  
+3. Switch play-mode to `VR_DISABLED`.  
+4. Show the VR error screen.
 
-   - If the player is in-world, leaves it
 
-   - VR session is destroyed, set `VR_INITIALIZED = false`
-
-   - VR Play Mode changes to `VR_DISABLED`
-
-   - Shows VR error screen
 
 ## Addon Development
 
 You should avoid any modifications of Visor Lifecycle to not risk the instability and issues with other addons
 
 #### How to use
-Make sure your addon check whether VR is currently active/focused to run your logic 
+Make sure your addon checks whether VR is currently active/focused to run your logic 
 if you are doing something outside of extendable Visor elements scope.
 
 It is especially important when you use mixin to modify minecraft for VR or your mod initially is created for vanilla minecraft and you want to 
