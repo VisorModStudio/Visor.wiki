@@ -8,3 +8,4 @@
 
 ## How it works
 - [Visor Lifecycle](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
+- [Visor Rendering pipeline](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
