@@ -4,11 +4,11 @@
 
 == Contents
 
-. https://github.com/Phoenix-Ra/Visor/wiki#what-is-visor[What is Visor?]
-. https://github.com/Phoenix-Ra/Visor/wiki#why-use-visor[Why use Visor?]
-. https://github.com/Phoenix-Ra/Visor/wiki#project-principles[Project Principles]
-. https://github.com/Phoenix-Ra/Visor/wiki#current-state[Current State]
-. https://github.com/Phoenix-Ra/Visor/wiki#plans[Plans]
+. [What is Visor?](#what-is-visor)
+. [Why use Visor?](#why-use-visor)
+. [Project Principles](#project-principles)
+. [Current State](#current-state)
+. [Plans](#plans)
 
 == What is Visor?
 
