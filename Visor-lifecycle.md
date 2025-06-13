@@ -34,7 +34,7 @@ State is updated at the beginning of Minecraft game loop:
 #### Error Handling
 
 When VR throws an error at any point:  
-1. If the player is in-world, leave the world.  
+1. If the player is in-world, disconnect. 
 2. Destroy the VR session and set state-mode to `OFF`.  
 3. Switch play-mode to `DISABLED`.  
 4. Show the VR error screen.
