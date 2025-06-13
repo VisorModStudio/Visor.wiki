@@ -8,12 +8,12 @@
 
 ## How Visor works
 
-- [Visor Addons](https://github.com/Phoenix-Ra/Visor/wiki/How-addons-work)
+- [Addons](https://github.com/Phoenix-Ra/Visor/wiki/How-addons-work)
 
-- [Visor Lifecycle](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
+- [Lifecycle](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
 
-- [VR Rendering](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
+- [Rendering](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
 
-- [VR Overlays](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
+- [Overlays](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
 
-- [VR Input system](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
+- [Input system](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
