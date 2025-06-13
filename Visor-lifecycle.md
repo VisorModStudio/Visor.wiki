@@ -3,7 +3,8 @@
 2. [Lifecycle](#lifecycle)
 4. [Addon Development](#addon-development)  
 
-### API
+
+## API
 
 API classes related to lifecycle:
 - [VisorClientState](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/VisorClientState.java)
@@ -12,9 +13,9 @@ API classes related to lifecycle:
 
 To access, you need to use VisorAPI#clientState() method
 
-### Lifecycle
+## Lifecycle
 
-#### Runtime
+### Runtime
 
 State is updated at the beginning of Minecraft game loop:
 
@@ -31,7 +32,7 @@ State is updated at the beginning of Minecraft game loop:
 3. **Focus**  
    - When state-mode is `ACTIVE` **and** the VR session window has focus, state-mode changed to `FOCUSED`, otherwise goes back to `ACTIVE`
 
-#### Error Handling
+### Error Handling
 
 When VR throws an error at any point:  
 1. If the player is in-world, disconnect. 
