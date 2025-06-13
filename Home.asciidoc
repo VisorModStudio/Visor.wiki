@@ -43,7 +43,7 @@ While the core functionality has been implemented, it hasn't been tested enough.
 
 Because I solo-developed such a big mod to the current state, I recognize that there may be various minor in-game issues and areas of the code that require further refinement to fully meet the project’s principles.
 
-If you are an enthusiastic VR developer and want to contribute to this project, please contact me on [https://discord.gg/wJX8sTDEdx(https://discord.gg/wJX8sTDEdx)\[Discord](https://discord.gg/wJX8sTDEdx%28https://discord.gg/wJX8sTDEdx%29[Discord)].
+If you are an enthusiastic VR developer and want to contribute to this project, please contact me on https://discord.gg/wJX8sTDEdx(https://discord.gg/wJX8sTDEdx[Discord].
 
 == Plans
 
