@@ -15,3 +15,5 @@
 - [VR Rendering](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
 
 - [VR Overlays](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
+
+- [VR Input system](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
