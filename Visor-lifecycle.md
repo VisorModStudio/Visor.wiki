@@ -1,62 +1,42 @@
 ## Contents
-1. [Play Modes](#play-modes)  
-2. [Lifecycle](#lifecycle)  
-3. [Addon Development](#addon-development)  
+1. [API](#api)
+2. [Lifecycle](#lifecycle)
+4. [Addon Development](#addon-development)  
 
-### Play Modes
+### API
 
-Visor supports three play-modes. Each mode controls whether the VR session is initialized and when VR rendering occurs.
+API classes related to lifecycle:
+- [VisorClientState](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/VisorClientState.java)
+- [VRPlayMode](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/VRPlayMode.java)
+- [VRStateMode](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/VRStateMode.java)
 
-#### VR_ENABLED _(default)_
-- **Behavior**  
-  - VR session initializes on startup and is playable from the main menu.  
-  - Requires a VR runtime & hardware.
-
-#### VR_WORLD_ONLY
-- **Behavior**  
-  - VR session initializes on startup but is playable only once you’re **in-world**.  
-  - Requires a VR runtime & hardware.
-
-#### VR_DISABLED
-- **Behavior**  
-  - VR session never initializes.  
-  - Does **not** require VR runtime or hardware.  
-  - Only modifies rendering of **remote** VR players (if connected to a server/plugin supporting Visor).
-
+To access, you need to use VisorAPI#clientState() method
 
 ### Lifecycle
 
-#### Flags
-
-| Flag               | `true` means                             | `false` means                                                    |
-|--------------------|------------------------------------------|------------------------------------------------------------------|
-| `VR_INITIALIZED`   | VR session has been created and is ready | No VR session is available; VR cannot render                     |
-| `VR_ACTIVE`        | VR is currently rendering                | Rendering falls back to vanilla                                  |
-| `VR_FOCUSED`       | VR is fully functional                   | In-game menu overlay shows; non-essential VR visuals disabled    |
-
 #### Runtime
 
-State is updated at the start of each MC game loop:
+State is updated at the beginning of Minecraft game loop:
 
 1. **Initialization**  
-   - After MC resources finish loading, attempt to initialize VR.  
-   - If **successful**, set `VR_INITIALIZED = true`.  
-   - If in **VR_DISABLED** mode, skip initialization entirely.
+   - After MC resources finish loading, attempt to initialize VR.
+   - If **successful**, state-mode changes to `INITIALIZED`.  
+   - If in **DISABLED** play-mode, skip initialization entirely.
 
 2. **Activation**  
-   - When `VR_INITIALIZED == true` **and** the HMD is put on, prepare the game for VR and set `VR_ACTIVE = true`.  
-   - **Edge case:** If you remove the HMD on a non-vanilla server, `VR_ACTIVE` remains `true`.  
-   - In **VR_WORLD_ONLY** mode, activation only occurs once you’re in-world.
+   - When state-mode is `INITIALIZED` **and** the HMD is put on, prepares the game for VR and changes state-mode to `ACTIVE`.  
+   - **Edge case:** If you take off the HMD on a server not supporting vanilla, state-mode will remain `ACTIVE`. 
+   - In **WORLD_ONLY** play-mode, activation only occurs once you’re in-world.
 
 3. **Focus**  
-   - When `VR_ACTIVE == true` **and** the VR session window has focus, set `VR_FOCUSED = true`.
+   - When state-mode is `ACTIVE` **and** the VR session window has focus, state-mode changed to `FOCUSED`, otherwise goes back to `ACTIVE`
 
 #### Error Handling
 
 When VR throws an error at any point:  
 1. If the player is in-world, leave the world.  
-2. Destroy the VR session and set `VR_INITIALIZED = false`.  
-3. Switch play-mode to `VR_DISABLED`.  
+2. Destroy the VR session and set state-mode to `OFF`.  
+3. Switch play-mode to `DISABLED`.  
 4. Show the VR error screen.
 
 
