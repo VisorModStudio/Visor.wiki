@@ -6,9 +6,7 @@
 
 ## API
 
-API classes related to addons:
-
-- [Addon package](https://github.com/Phoenix-Ra/Visor/tree/dev/visor-api/src/main/java/me/phoenixra/visor/api/common/addon)
+- [Addon classes package](https://github.com/Phoenix-Ra/Visor/tree/dev/visor-api/src/main/java/me/phoenixra/visor/api/common/addon)
 
 
 
