@@ -1,93 +1,15 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Contents
 1. [API](#api)
-2. [Lifecycle](#lifecycle)
-4. [Addon Development](#addon-development)  
+2. [Basics](#basics)
+4. [Available Visor Elements](#available-visor-elements)  
 
 
 ## API
 
 API classes related to lifecycle:
-- [VisorClientState](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/VisorClientState.java)
-- [VRPlayMode](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/VRPlayMode.java)
-- [VRStateMode](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/VRStateMode.java)
 
-To access, you need to use VisorAPI#clientState() method
+- [Addon classes package](https://github.com/Phoenix-Ra/Visor/tree/dev/visor-api/src/main/java/me/phoenixra/visor/api/common/addon)
+
 
 
 ## Basics
@@ -125,11 +47,12 @@ What are the element registries?
 That is where elements are managed. You can use them to add/remove any element via its ID or remove all elements with specified owner.
 
 
+## Available Visor Elements
 
-Currently available Visor elements and their registries:
 
-- [VisorTask](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/tasks/VisorTask.java)
-its [VisorTask registry](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/VisorClient.java#L35)
+- [VisorTask](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/tasks/VisorTask.java),
+its [registry](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/VisorClient.java#L35)
 
-...
-...
+- [VisorAction](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/tasks/VisorTask.java),
+its [registry](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/input/InputManager.java#L21)
+
