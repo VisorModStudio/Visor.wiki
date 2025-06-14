@@ -20,9 +20,9 @@ To access, you need to use VisorAPI#clientState() method
 State is updated at the beginning of Minecraft game loop:
 
 1. **Initialization**  
-   - After MC resources finish loading, attempt to initialize VR.
-   - If **successful**, state-mode changes to `INITIALIZED`.  
-   - If in **DISABLED** play-mode, skip initialization entirely.
+   - After MC resources finish loading, initializes VisorClient, client-related classes and addons
+   - If play-mode is not **DISABLED**, attempt to initialize VR.
+   - If **successful**, state-mode changes to `INITIALIZED`.
 
 2. **Activation**  
    - When state-mode is `INITIALIZED` **and** the HMD is put on, prepares the game for VR and changes state-mode to `ACTIVE`.  
