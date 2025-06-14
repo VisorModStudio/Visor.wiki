@@ -12,7 +12,7 @@
 
 - [Lifecycle](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
 
-- [Rendering](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
+- [Rendering](https://github.com/Phoenix-Ra/Visor/wiki/Visor-rendering)
 
 - [Overlays](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
 
