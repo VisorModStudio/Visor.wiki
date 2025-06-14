@@ -21,7 +21,7 @@ State is updated at the beginning of Minecraft game loop:
 
 1. **Initialization**  
    - After MC resources finish loading, initializes VisorClient, client-related classes and addons
-   - If play-mode is not **DISABLED**, attempt to initialize VR.
+   - If play-mode is not **DISABLED**, attempts to initialize VR session.
    - If **successful**, state-mode changes to `INITIALIZED`.
 
 2. **Activation**  
