@@ -30,7 +30,7 @@ To achieve this, the project is guided by the following principles:
 
 * *Lightweight:* No unnecessary elements that increase complexity for either players or developers.
 * *Vanilla-Based:* Avoids non-vanilla features to serve as a solid foundation for other projects.
-* *Server logic optional:* Ensures you can play on servers not supporting Visor through plugin or mod.
+* *Server logic optional:* Ensures you can play on servers not supporting Visor through plugin or mod. (exception are the servers using strong anti-cheat plugins banning for unusual movements caused by VR)
 * *Readable Code:* Prioritizes easily understandable code and a clean architecture.
 * *Addon-Friendly:* Designed to be highly modifiable by addons.
 * *VR-Focused:* Recognizes that Minecraft Java is primarily developed for PC, and some of its parts may not translate seamlessly to VR. Where necessary, these parts are modified to ensure they provide a good VR player experience.
