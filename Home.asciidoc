@@ -48,4 +48,4 @@ If you are an enthusiastic VR developer and want to contribute to this project, 
 
 - Create Visor Essentials addon
 
-- Publish open beta on July
+- Publish open beta release on July
