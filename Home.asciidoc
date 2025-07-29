@@ -20,7 +20,7 @@ VR is run through OpenXR, which allows you to play from any VR runtime supportin
 
 Visor is built to be not overcrowded with features modifying vanilla (only necessary), and easily modifiable by addons.
 
-It has many unique features. 
+It also includes unique and powerful features.
 
 These are the most interesting:
 
