@@ -18,7 +18,7 @@ VR is run through OpenXR, which allows you to play from any VR runtime supportin
 
 == Why use Visor?
 
-Visor is built to be simple, not overcrowded with features, and easily modifiable by addons.
+Visor is built to be not overcrowded with features modifying vanilla (only necessary), and easily modifiable by addons.
 
 From a player’s perspective, it is more intuitive to play and, with support of addons, can be highly customized to the player’s preferred experience.
 
@@ -30,7 +30,7 @@ To achieve this, the project is guided by the following principles:
 
 * *Lightweight:* No unnecessary elements that increase complexity for either players or developers.
 * *Vanilla-Based:* Avoids non-vanilla features to serve as a solid foundation for other projects.
-* *Server logic optional:* Ensures you can play on servers not supporting Visor through plugin or mod. (exception are the servers using strong anti-cheat plugins banning for unusual movements)
+* *Server logic optional:* Ensures you can play on servers not supporting Visor through plugin or mod. (exception are the servers using strong anti-cheat plugins cancelling unusual movements)
 * *Readable Code:* Prioritizes easily understandable code and a clean architecture.
 * *Addon-Friendly:* Designed to be highly modifiable by addons.
 
@@ -40,12 +40,11 @@ Visor is in an open beta development stage.
 
 While the core functionality has been implemented, it hasn't been tested enough.
 
-Because I solo-developed such a big mod to the current state, I recognize that there may be various minor in-game issues and areas of the code that require further refinement to fully meet the project’s principles.
+Because I solo-developed such a big mod to the current state, I recognize that there may be various issues and areas of the code that require further refinement to fully meet the project’s principles.
 
-If you are an enthusiastic VR developer and want to contribute to this project, please contact me on https://discord.gg/wJX8sTDEdx(https://discord.gg/wJX8sTDEdx[Discord].
+If you are an enthusiastic VR developer and want to contribute to this project, please contact me on 
+https://discord.gg/wJX8sTDEdx[Discord].
 
 == Plans
 
-- Create Visor Essentials addon
-
-- Publish open beta release on July
+- You can find them on https://discord.gg/wJX8sTDEdx[Visor Mod Community Discord].
