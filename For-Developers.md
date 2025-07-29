@@ -14,6 +14,10 @@
 
 - [Rendering](https://github.com/Phoenix-Ra/Visor/wiki/Visor-rendering)
 
+- [Decorators](https://github.com/VisorMod/Visor/wiki/VR-Decorators)
+
 - [Overlays](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
 
 - [Input system](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
+
+
