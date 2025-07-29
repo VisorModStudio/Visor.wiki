@@ -1,3 +1,5 @@
+Simple templates:
+
 Fabric-only: [VisorAddonFabric](https://github.com/VisorMod/VisorAddonFabric)
 
 Forge-only: [VisorAddonForge](https://github.com/VisorMod/VisorAddonForge)
