@@ -21,16 +21,16 @@ State is updated at the beginning of Minecraft game loop:
 
 1. **Initialization**  
    - After MC resources finish loading, initializes VisorClient, client-related classes and addons
-   - If play-mode is not **DISABLED**, attempts to initialize VR session.
-   - If **successful**, state-mode changes to `INITIALIZED`.
+   - If VRPlayMode is not **DISABLED**, attempts to initialize VR session.
+   - If **successful**, VRStateMode changes to `INITIALIZED`.
 
 2. **Activation**  
-   - When state-mode is `INITIALIZED` **and** the HMD is put on, prepares the game for VR and changes state-mode to `ACTIVE`.  
-   - **Edge case:** If you take off the HMD on a server not supporting vanilla, state-mode will remain `ACTIVE`. 
-   - In **WORLD_ONLY** play-mode, activation only occurs once you’re in-world.
+   - When VRStateMode is `INITIALIZED` **and** the HMD is put on, prepares the game for VR and changes state-mode to `ACTIVE`.  
+   - **Edge case:** If you take off the HMD on a server not supporting vanilla, VRStateMode will remain `ACTIVE`. 
+   - In **WORLD_ONLY** VRPlayMode, activation only occurs once you’re in-world.
 
 3. **Focus**  
-   - When state-mode is `ACTIVE` **and** the VR session window has focus, state-mode changed to `FOCUSED`, otherwise goes back to `ACTIVE`
+   - When VRStateMode is `ACTIVE` **and** the VR session window has focus, VRStateMode changed to `FOCUSED`, otherwise goes back to `ACTIVE`
 
 ### Error Handling
 
