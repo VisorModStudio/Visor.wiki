@@ -20,6 +20,22 @@ VR is run through OpenXR, which allows you to play from any VR runtime supportin
 
 Visor is built to be not overcrowded with features modifying vanilla (only necessary), and easily modifiable by addons.
 
+It has many unique features. 
+
+These are the most interesting:
+
+- *VR overlays.*. In Visor every GUI element is overlay.
+Developers can easily create custom overlays without worrying about low-level implementation — focus entirely on visuals and logic!
+
+- *VR overlay templates.* Regular players can customize their own overlays, depending on the templates provided by Visor and installed addons.
+
+- *Built-in VR keybindings settings*. Allow to customize VR keybindings in a convenient user-friendly menu.
+
+- *VR Decorators*. Developers can fully control which VR elements are displayed, including hands, overlays, hand/game effects. So, whatever custom visuals can be added and replaced with default.
+
+- *VR Hand and Game effects*. Developers can create effects that are attached to the player or their hands.
+
+
 From a player’s perspective, it is more intuitive to play and, with support of addons, can be highly customized to the player’s preferred experience.
 
 == Project principles
