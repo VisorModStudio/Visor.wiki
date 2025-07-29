@@ -20,6 +20,6 @@
 
 - [Overlays](https://github.com/VisorMod/Visor/wiki/VR-Overlays)
 
-- [Input system](https://github.com/VisorMod/Visor/wiki/Visor-lifecycle)
+- [Input system](https://github.com/VisorMod/Visor/wiki/VR-Input-System)
 
 
