@@ -14,7 +14,7 @@
 
 - [Rendering](https://github.com/Phoenix-Ra/Visor/wiki/Visor-rendering)
 
-- [Decorators and effects](https://github.com/VisorMod/Visor/wiki/VR-Decorators)
+- [Decorators and effects](https://github.com/VisorMod/Visor/wiki/VR-Decorators-and-effects)
 
 - [Overlays](https://github.com/Phoenix-Ra/Visor/wiki/Visor-lifecycle)
 
