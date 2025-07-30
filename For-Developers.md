@@ -17,7 +17,7 @@
 
 - [Decorators and effects](https://github.com/VisorMod/Visor/wiki/VR-Decorators-and-effects)
 
-- [Overlays](https://github.com/VisorMod/Visor/wiki/VR-Overlays)
+- [GUI and Overlays](https://github.com/VisorMod/Visor/wiki/GUI-and-Overlays)
 
 - [Input system](https://github.com/VisorMod/Visor/wiki/VR-Input-System)
 
