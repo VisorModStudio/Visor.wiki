@@ -31,7 +31,7 @@ Developers can easily create custom overlays without worrying about low-level im
 
 - *Built-in VR keybindings settings*. Allow to customize VR keybindings in a convenient user-friendly menu.
 
-- *VR Decorators*. Developers can fully control which VR elements are displayed, including hands, overlays, hand/game effects. So, whatever custom visuals can be added and replaced with default.
+- *VR Decorators*. Developers can fully control which VR elements are displayed, including hands, overlays, hand/game effects. So, whatever custom/overriden visuals can be added
 
 - *VR Hand and Game effects*. Developers can create effects that are attached to the player or their hands.
 
