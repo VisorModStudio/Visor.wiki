@@ -23,7 +23,7 @@ Only use `visor-core` if:
 
 * The functionality you need is not exposed through `visor-api`
 
-In such cases, you can use the `visor-fabric` or `visor-forge` artifact, which includes `visor-core`. However, you should still **minimize your reliance on `visor-core`** wherever possible.
+In such cases, you can use the `visor-fabric` or `visor-forge` artifact, which includes both `visor-api` and `visor-core`. However, you should still **minimize your reliance on `visor-core`** wherever possible.
 
 
 
