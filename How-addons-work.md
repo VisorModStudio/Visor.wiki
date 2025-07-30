@@ -48,9 +48,6 @@ That is where elements are managed. You can use them to add/remove any element v
 ## Available Visor Elements
 
 
-- [VisorTask](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/tasks/VisorTask.java),
-its [registry](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/VisorClient.java#L35)
+Access visor element registries with: `VisorAPI.addonManager().getRegistries()`
 
-- [VisorAction](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/tasks/VisorTask.java),
-its [registry](https://github.com/Phoenix-Ra/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/client/input/InputManager.java#L21)
-
+You will get [this interface](https://github.com/VisorMod/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/common/addon/VisorRegistries.java), that has all available registries for addons
