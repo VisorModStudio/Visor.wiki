@@ -26,7 +26,7 @@ State is updated at the beginning of Minecraft game loop:
 
 2. **Activation**  
    - When VRStateMode is `INITIALIZED` **and** the current VRPlayMode allows active VR, prepares the game for VR and changes state-mode to `ACTIVE`.  
-   - **Edge case:** If you take off the HMD on a server not supporting vanilla, VRStateMode will remain `ACTIVE`. 
+   - **Edge case:** If you are on a server not supporting vanilla, VRStateMode will remain `ACTIVE`.
    - In **WORLD_ONLY** VRPlayMode, activation only occurs once you’re in-world.
 
 3. **Focus**  
