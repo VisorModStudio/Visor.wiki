@@ -49,7 +49,7 @@ You should avoid any modifications of Visor Lifecycle to not risk the instabilit
 Make sure your addon checks whether VR is currently active/focused to run your logic 
 if you are doing something outside of Visor elements scope.
 
-It is especially important when you use mixin to modify minecraft for VR or your mod initially is created for vanilla minecraft and you want to 
+It is especially important when you use mixin to modify minecraft for VR or your mod is initially created for non-VR minecraft and you want to 
 add support for VR.
 
-For Visor elements, you won't need that mostly. Unless you want to have your logic active when VR_FOCUSED true
+For Visor elements, you won't need that mostly. Unless you want to have your logic active when VR_FOCUSED is true
