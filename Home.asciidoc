@@ -63,4 +63,4 @@ https://discord.gg/wJX8sTDEdx[Discord].
 
 == Plans
 
-- You can find them on https://discord.gg/wJX8sTDEdx[Visor Mod Community Discord].
+- You can find them https://github.com/orgs/VisorMod/projects/1[here].
