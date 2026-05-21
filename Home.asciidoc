@@ -40,27 +40,26 @@ From a player’s perspective, it is more intuitive to play and, with support of
 
 == Project principles
 
-The project aims to provide Minecraft VR developers with a core mod that is both easily modifiable and extendable with addons, while also enhancing the overall experience for VR players.
+The project is guided by the following principles:
 
-To achieve this, the project is guided by the following principles:
+- **Platform-first:** Every non-essential feature lives in an addon. 
+  You decide what's in your game; we build the foundation.
 
-* *Lightweight:* No unnecessary elements that increase complexity for either players or developers.
-* *Vanilla-Based:* Avoids non-vanilla features to serve as a solid foundation for other projects.
-* *Server logic optional:* Ensures you can play on servers not supporting Visor through plugin or mod. (exception are the servers using strong anti-cheat plugins cancelling unusual movements)
-* *Readable Code:* Prioritizes easily understandable code and a clean architecture.
-* *Addon-Friendly:* Designed to be highly modifiable by addons.
+- **Lightweight:** No unnecessary features overcomplicating the core. Easier to
+  maintain, easier to extend.
 
-== Current state
+- **Vanilla-Based:** Stays close to vanilla Minecraft so addons and
+  projects build on a stable foundation.
 
-Visor is in an open beta development stage.
+- **User-friendly:** Intuitive to play, good UI, no unnecessary options and just common sense.
 
-While the core functionality has been implemented, it hasn't been tested enough.
+- **Readable Code:** The codebase is built to be understood, not just to
+  work.
 
-Because I solo-developed such a big mod to the current state, I recognize that there may be various issues and areas of the code that require further refinement to fully meet the project’s principles.
-
-If you are an enthusiastic VR developer and want to contribute to this project, please contact me on 
-https://discord.gg/wJX8sTDEdx[Discord].
 
 == Plans
 
 - You can find them https://github.com/orgs/VisorMod/projects/1[here].
+
+If you are an enthusiastic VR developer and want to contribute to this project, please contact me on 
+https://discord.gg/wJX8sTDEdx[Discord].
