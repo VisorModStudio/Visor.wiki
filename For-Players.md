@@ -3,6 +3,6 @@
 
 HotKeys
 
-- Cntrl + F7 - Switch between VR Play modes while in main menu
+- CTRL + F7 - Switch between VR Play modes while in main menu
 
 - F5 - Switch between mirror modes
