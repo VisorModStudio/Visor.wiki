@@ -8,6 +8,10 @@
 
 ## How to start
 
+I. Quick Start
+
+II. Manual install
+
 
 ## VR Settings
 
