@@ -25,7 +25,7 @@ II. Manual install
 
 ## VR Settings
 
-Here the advanced VR settings are explained
+Guide for advanced VR settings
 
 Presets...
 
