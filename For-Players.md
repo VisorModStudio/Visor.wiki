@@ -3,7 +3,7 @@
 ## Contents
 1. [How to Start](#how-to-start)
 2. [VR Settings](#vr-settings)
-4. [HotKeys](#hotkeys) 
+4. [Hotkeys](#hotkeys) 
 
 
 ## How to start
@@ -11,7 +11,7 @@
 
 ## VR Settings
 
-## HotKeys
+## Hotkeys
 
 - CTRL + F7 - Switch between VR Play modes while in main menu
 
