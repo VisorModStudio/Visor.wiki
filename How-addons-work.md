@@ -6,7 +6,7 @@
 
 ## API
 
-- [Addon classes package](https://github.com/Phoenix-Ra/Visor/tree/dev/visor-api/src/main/java/me/phoenixra/visor/api/common/addon)
+- [Addon classes package](https://github.com/VisorModStudio/Visor/tree/dev/visor-api/src/main/java/org/vmstudio/visor/api/common/addon)
 
 
 
@@ -50,4 +50,4 @@ That is where components are managed. You can use them to add/remove any compone
 
 Access visor component registries with: `VisorAPI.addonManager().getRegistries()`
 
-You will get [this interface](https://github.com/VisorMod/Visor/blob/dev/visor-api/src/main/java/me/phoenixra/visor/api/common/addon/VisorRegistries.java), that has all available registries for addons
+You will get [this interface](https://github.com/VisorModStudio/Visor/blob/dev/visor-api/src/main/java/org/vmstudio/visor/api/common/addon/ComponentRegistries.java), that has all available registries for addons
