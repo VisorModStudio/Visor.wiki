@@ -12,6 +12,7 @@ I. Quick Start
 
 II. Manual install
 
+## Official addons
 
 ## VR Settings
 
