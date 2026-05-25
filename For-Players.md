@@ -11,7 +11,7 @@
 
 ## VR Settings
 
-Here the most advanced VR settings are explained
+Here the advanced VR settings are explained
 
 Presets...
 
