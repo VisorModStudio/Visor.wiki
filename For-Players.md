@@ -11,6 +11,16 @@
 
 ## VR Settings
 
+Here the most advanced VR settings are explained
+
+Presets...
+
+Controls...
+
+Overlays...
+
+
+
 ## Hotkeys
 
 - CTRL + F7 - Switch between VR Play modes while in main menu
