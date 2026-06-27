@@ -2,6 +2,8 @@
 
 **WIKI is in development, some topics might not be finished or missing**
 
+**We will continue to work on WIKI after 0.6.0**
+
 == Contents
 
 . xref:what-is-visor[What is Visor?]
