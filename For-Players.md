@@ -1,9 +1,9 @@
 **WIKI is in development, some topics might not be finished or missing**
 
 
-## Addon development
-
 - [How to start](https://github.com/VisorModStudio/Visor/wiki/How-to-start)
+
+- [Official addons](https://github.com/VisorModStudio/Visor/wiki/Official-addons)
 
 - [VR Settings](https://github.com/VisorModStudio/Visor/wiki/VR-settings)
 
@@ -20,18 +20,6 @@
 4. [Hotkeys](#hotkeys) 
 
 
-## How to start
-
-I. Quick Start
-
-Soon...
-
-II. Manual install
-
-1. Download **[Visor](https://modrinth.com/mod/visor)**
-2. Add the addons of your choice
-3. Configure
-4. Enjoy!
 
 ## Official addons
 
