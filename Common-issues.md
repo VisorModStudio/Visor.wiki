@@ -15,7 +15,7 @@ Solution: Use only Visor or Vivecraft, not both
 **Symptoms**
 
 In latest.log  you see an error:
-ERROR_FORM_FACTOR_UNAVAILABLE - no VR runtime detected
+ERROR_FORM_FACTOR_UNAVAILABLE - it means no VR runtime detected
 
 **What are the causes and solutions:**
 
