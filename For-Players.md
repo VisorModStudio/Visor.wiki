@@ -1,5 +1,19 @@
 **WIKI is in development, some topics might not be finished or missing**
 
+
+## Addon development
+
+- [How to start](https://github.com/VisorMod/Visor/wiki/How-to-create-an-addon)
+
+- [VR Settings](https://github.com/VisorMod/Visor/wiki/How-to-create-an-addon)
+
+- [Hotkeys](https://github.com/VisorMod/Visor/wiki/How-to-create-an-addon)
+
+- [Common issues](https://github.com/VisorMod/Visor/wiki/Addon-examples)
+
+- [FAQ](https://github.com/VisorMod/Visor/wiki/Addon-examples)
+
+
 ## Contents
 1. [How to Start](#how-to-start)
 2. [VR Settings](#vr-settings)
