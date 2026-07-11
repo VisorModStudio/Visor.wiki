@@ -5,13 +5,13 @@
 
 - [How to start](https://github.com/VisorModStudio/Visor/wiki/How-to-start)
 
-- [VR Settings](https://github.com/VisorMod/Visor/wiki/How-to-create-an-addon)
+- [VR Settings](https://github.com/VisorModStudio/Visor/wiki/VR-settings)
 
-- [Hotkeys](https://github.com/VisorMod/Visor/wiki/How-to-create-an-addon)
+- [Hotkeys](https://github.com/VisorModStudio/Visor/wiki/Hotkeys)
 
-- [Common issues](https://github.com/VisorMod/Visor/wiki/Addon-examples)
+- [Common issues](https://github.com/VisorModStudio/Visor/wiki/Common-issues)
 
-- [FAQ](https://github.com/VisorMod/Visor/wiki/Addon-examples)
+- [FAQ](https://github.com/VisorModStudio/Visor/wiki/FAQ)
 
 
 ## Contents
