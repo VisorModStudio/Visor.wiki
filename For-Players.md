@@ -3,7 +3,7 @@
 
 ## Addon development
 
-- [How to start](https://github.com/VisorMod/Visor/wiki/How-to-create-an-addon)
+- [How to start](https://github.com/VisorModStudio/Visor/wiki/How-to-start)
 
 - [VR Settings](https://github.com/VisorMod/Visor/wiki/How-to-create-an-addon)
 
