@@ -19,7 +19,7 @@ ERROR_FORM_FACTOR_UNAVAILABLE - it means no VR runtime detected
 
 **What are the causes and solutions:**
 
-If player use SteamVR runtime directly or through Steam Link/ Pico connect etc -  Player Forgot to turn on OpenXR support
+If you use SteamVR runtime directly or through Steam Link/ Pico connect etc -  Enable OpenXR support
 
 [How to enable OpenXR support](https://steamcommunity.com/sharedfiles/filedetails/?id=3343194613)
 
