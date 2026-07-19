@@ -17,13 +17,13 @@ ERROR_FORM_FACTOR_UNAVAILABLE - it means no VR runtime detected
 
 **What are the causes and solutions:**
 
-### OpenXR support not enabled on SteamVR
+### 1) OpenXR support not enabled on SteamVR
 - [How to enable OpenXR support](https://steamcommunity.com/sharedfiles/filedetails/?id=3343194613)
 
-### SteamVR Not Detecting Headset unless steam ran as admin (Error 108)
+### 2) SteamVR Not Detecting Headset unless steam ran as admin (Error 108)
 
 To fix:
-The most obvious solution is to run steamVR as admin.
+The most obvious solution is to run steam as admin.
 
 But for those who want a complete fix on Windows:
 
@@ -37,7 +37,7 @@ But for those who want a complete fix on Windows:
 
 [Reddit post](https://www.reddit.com/r/SteamVR/comments/1756h1h/fix_steamvr_not_detecting_headset_unless_steam/)
 
-### In other cases - VR runtime just not recognized / not found
+### 3) In other cases - VR runtime just not recognized / not found
 
 ----
 
