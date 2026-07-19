@@ -13,7 +13,7 @@ Solution: Use only Visor or Vivecraft, not both
 **Symptoms**
 
 In latest.log  you see an error:
-ERROR_FORM_FACTOR_UNAVAILABLE - it means no VR runtime detected
+ERROR_FORM_FACTOR_UNAVAILABLE - it means no VR runtime or headset detected
 
 **What are the causes and solutions:**
 
@@ -37,7 +37,7 @@ But for those who want a complete fix on Windows:
 
 [Reddit post](https://www.reddit.com/r/SteamVR/comments/1756h1h/fix_steamvr_not_detecting_headset_unless_steam/)
 
-### 3) In other cases - VR runtime just not recognized / not found
+### 3) In other cases - VR runtime or headset just not recognized / not found
 
 ----
 
