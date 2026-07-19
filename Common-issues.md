@@ -33,7 +33,7 @@ But for those who want a complete fix on Windows:
 - Scroll down to the bottom until you find something named "User Account Control: Run all administrators in Admin Approval Mode"
 - Double Click on it then disable it.
 - Restart PC.
-- .After this is done, restart your pc and uninstall SteamVR and Reinstall it.
+- After this is done, restart your pc and uninstall SteamVR and Reinstall it.
 
 [Reddit post](https://www.reddit.com/r/SteamVR/comments/1756h1h/fix_steamvr_not_detecting_headset_unless_steam/)
 
