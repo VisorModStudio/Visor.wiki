@@ -38,7 +38,7 @@ But it does not always work.
 To manually enable Vulkan:
 - Go to VRSettings -> Rendering
 - Find GraphicsAPI option and set it to Vulkan
-- Restart game or start/restart VR (with button in main menu)
+- Restart game or VR session (with button in main menu)
 
 
 ----
