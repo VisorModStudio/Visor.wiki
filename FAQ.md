@@ -1,4 +1,30 @@
 **WIKI is in development, some topics might not be finished or missing**
+## Contents
+1. [Does Visor support multiplayer?](#does-visor-support-multiplayer)
+2. [Can I play with Intel GPU?](#can-i-play-with-intel-gpu)
+
+
+## Does Visor support multiplayer?
+
+1. You can join servers not supporting Visor and play with some limitations
+
+(no twoHanded gameplay, no teleportation movement and anything what requires server-side supporting Visor) 
+
+The other thing, is that some anticheats may block your movements and world interactions, because VR behaves non-PC way
+
+All other players will see u as usual PC player
+
+2. Full server support of Visor
+
+Just add Visor mod to your server.
+VR players and Non-VR players using Visor should see VR players body as well as being able to use all the Visor server side features (twoHanded, teleportation etc)
+
+
+3. Visor and vanilla servers support
+
+With VisorPlugin from 0.5.0
+
+----
 
 ## Can I play with Intel GPU?
 
