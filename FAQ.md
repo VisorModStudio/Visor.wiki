@@ -6,23 +6,22 @@
 
 ## Does Visor support multiplayer?
 
-1. You can join servers not supporting Visor and play with some limitations
+### 1. Servers supporting Visor
+(With Visor mod or plugin on server)
 
-(no twoHanded gameplay, no teleportation movement and anything what requires server-side supporting Visor) 
+Yes, VR players and Non-VR players with Visor mod installed should see 
+VR players movements as well as use all Visor features allowed by server
 
-The other thing, is that some anticheats may block your movements and world interactions, because VR behaves non-PC way
+### 2. Servers not supporting Visor
+(Without Visor mod or plugin on server)
 
-All other players will see u as usual PC player
+Yes, you can join and play but with some limitations:
+- Visor features requiring server-side support will not work
+- Some anticheats may block your movements and world interactions, because VR behaves non-PC way
+- All other players will see u as usual PC player
 
-2. Full server support of Visor
-
-Just add Visor mod to your server.
-VR players and Non-VR players using Visor should see VR players body as well as being able to use all the Visor server side features (twoHanded, teleportation etc)
-
-
-3. Visor and vanilla servers support
-
-With VisorPlugin from 0.5.0
+### 3. Visor and vanilla servers support
+Yes, with VisorPlugin from 0.5.0
 
 ----
 
