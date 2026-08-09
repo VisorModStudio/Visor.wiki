@@ -28,7 +28,7 @@ Yes, with VisorPlugin from 0.5.0
 ## Can I play with Intel GPU?
 
 Yes you can!
-From 0.5.0beta we added support for GPUs and VR runtimes that does not support OpenGL
+From 0.5.0beta we added support for GPUs and VR runtimes not supporting OpenGL
 
 Visor can use Vulkan as a bridge between Minecraft rendering and VR.
 
