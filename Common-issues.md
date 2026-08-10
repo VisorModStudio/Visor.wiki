@@ -45,8 +45,7 @@ But for those who want a complete fix on Windows:
 
 This usually happens on systems with dual GPUs such as gaming laptops.
 
-If your PC only has an Intel integrated GPU, then you won't be able to play Visor (VR + OpenGL don't like intel)
-
+If your PC only has an Intel integrated GPU, you can try [this solution](https://github.com/VisorModStudio/Visor/wiki/FAQ#can-i-play-with-intel-gpu)
 ### Solution For Windows users:
 
 You need to force your PC to use gaming GPU for java application
