@@ -4,6 +4,8 @@
 
 It can cause different problems, most common is broken height, you can be 4 meters while hands are normal.
 
+From Visor 0.5.0, when Vivecraft is detected, Visor intentionally crashes the game with message about incompatibility
+
 Solution: Use only Visor or Vivecraft, not both
 
 ----
