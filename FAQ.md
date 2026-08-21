@@ -32,6 +32,13 @@ From 0.5.0beta we added support for GPUs and VR runtimes not supporting OpenGL
 
 Visor can use Vulkan as a bridge between Minecraft rendering and VR.
 
+The idea is the following:
+1. There is Minecraft and VR rendering separately
+2. Visor render minecraft frames for eyes and send them through Vulkan API, not OpenGL
+
+So, that way, minecraft stays openGL, but interaction with VR is through Vulkan.
+It does not need Vulkan mod or 26.2 to work
+
 By default, Visor should detect you are using intel and auto switch to Vulkan.
 But it does not always work.
 
