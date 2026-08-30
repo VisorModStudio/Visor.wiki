@@ -1,3 +1,5 @@
+**WIKI is in development, some topics might not be finished or missing**
+
 # Customizing the HUD & Overlays
 This guide covers how to access, configure, and create custom overlays in Visor, including details on overlay identity, general settings, pose transforms, and template-specific actions.
 
