@@ -7,6 +7,8 @@
 
 - [VR Settings](https://github.com/VisorModStudio/Visor/wiki/VR-settings)
 
+- [Overlays guide](https://github.com/VisorModStudio/Visor/wiki/Overlays-guide)
+
 - [Hotkeys](https://github.com/VisorModStudio/Visor/wiki/Hotkeys)
 
 - [Common issues](https://github.com/VisorModStudio/Visor/wiki/Common-issues)
