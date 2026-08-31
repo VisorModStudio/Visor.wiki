@@ -1,14 +1,20 @@
 **WIKI is in development, some topics might not be finished or missing**
 
-## Quick start
-To quickly attach your Minecraft HUD elements to your arms and hands:
- * Go to **VR Settings -> Presets**.
- * Select and apply the `Defaults: Hand HUD` preset.
-This preset splits your standard 2D HUD into sections across your arms, placing the top half of your HUD on your left hand and the bottom half on your right hand.
+## What are overlays
+Overlays are 2D graphical user interfaces for VR. Powerful Visor feature, highly customizable.
 
+### Overlay Types:
 
-## Accessing Overlay Settings
-To manage or edit your overlays:
+**Built-in overlays** - Created by Visor or Visor addons.
+
+They are limited in options, some of them don't even have options at all. For example: keyboard, hotbar, movementState
+
+**Custom overlays** - Created and fully controlled by you!
+
+They are based on overlay template - it is a foundation of custom overlay, providing its logic and customization options.
+
+## Getting started
+To manage your overlays:
  * Open **VR Settings**.
  * Select **Setup Overlays (VR)**.
 
