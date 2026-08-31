@@ -14,9 +14,25 @@ They are limited in options, some of them don't even have options at all. For ex
 They are based on overlay template - it is a foundation of custom overlay, providing its logic and customization options.
 
 ## Getting started
-To manage your overlays:
+
+### Editing overlays
  * Open **VR Settings**.
- * Select **Setup Overlays (VR)**.
+ * Click on **Setup Overlays**. (Right side of VR Settings)
+
+You should see this:
+
+<img width="410" height="332" alt="image" src="https://github.com/user-attachments/assets/fa7c2c61-42f0-44ec-a7f1-81d4e3dcc97e" />
+<img width="410" height="332" alt="image" src="https://github.com/user-attachments/assets/282c6baf-1693-4425-bda9-20df197b8553" />
+
+1. **List of overlays available** (depends on filters applied)
+2. **Search text box and Filters button**
+3. **Info about selected overlay** - Its name, addon which handles its logic, identifier, template name (if custom overlay), overlay icon, description
+4. **Edit options** - here you can select options to modify, loadDefaults (defaults are delivered from template or built-in overlay). If it is a custom overlay, you can delete it. When you finished editing options, **don't forget to click "Save"**!!
+
+### Creating new overlays
+ * Open **VR Settings**.
+ * Click on **Setup Overlays**. (Right side of VR Settings)
+ * Click on **Create Overlay** tab.
 
 ## Overlays Overview
 Visor features both built-in overlays and support for custom user created overlays.
