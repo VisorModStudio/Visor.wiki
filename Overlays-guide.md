@@ -34,15 +34,14 @@ You should see this:
 
 You should see this:
 
-<img width="463" height="397" alt="image" src="https://github.com/user-attachments/assets/95f8d96c-916b-4689-974d-d16193ec2bbf" />
 <img width="463" height="397" alt="image" src="https://github.com/user-attachments/assets/a287a125-9f25-4cfd-bbed-006027727c4c" />
 
-1. Type Overly Id
-2. Type Overlay Name
-3. Type Overlay Description (Optional)
-4. Specify Overlay icon (Optional)
-5. Select Overlay template
-6. Create and finish
+1. **Specify Overlay Id** - it is unique identifier for your overlay and a name of a config file. You can type whatever you want. For convenience, it is strongly suggested to type id similar to overlay's name. For example: id "hud_health", name "HUD Health".
+2. **Specify Overlay Name** - Name displayed in overlay settings, something what should shortly describe what your overlay is for
+3. **Specify Overlay Description (Optional)** - Detailed description displayed in overlay settings. In most cases just ignore it. Useful for Modpacks or Visor presets creators
+4. **Specify Overlay icon (Optional)** - Icon for an overlay. In most cases just ignore it. Useful for Modpacks or Visor presets creators
+5. **Select Overlay template** - Select the template you want to use for your overlay. Button, HUD, Chat etc...
+6. **Create and finish** - Once you specified "Id" and "Name" correctly as well as selected template, you can finish to move on to configure overlay's options
 
 
 ## Overlays Overview
