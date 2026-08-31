@@ -36,7 +36,7 @@ You should see this:
 
 <img width="463" height="397" alt="image" src="https://github.com/user-attachments/assets/a287a125-9f25-4cfd-bbed-006027727c4c" />
 
-1. **Specify Overlay Id** - it is unique identifier for your overlay and a name of a config file. You can type whatever you want. For convenience, it is strongly suggested to type id similar to overlay's name. For example: id "hud_health", name "HUD Health".
+1. **Specify Overlay Id** - it is Visor's internal identifier for your overlay and a name for its config file. You can type whatever you want. For convenience, it is strongly suggested to type id similar to overlay's name. For example: id "hud_health", name "HUD Health".
 2. **Specify Overlay Name** - Name displayed in overlay settings, something what should shortly describe what your overlay is for
 3. **Specify Overlay Description (Optional)** - Detailed description displayed in overlay settings. In most cases just ignore it. Useful for Modpacks or Visor presets creators
 4. **Specify Overlay icon (Optional)** - Icon for an overlay. In most cases just ignore it. Useful for Modpacks or Visor presets creators
