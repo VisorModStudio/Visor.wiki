@@ -3,15 +3,13 @@
 ## What are overlays
 Overlays are 2D graphical user interfaces for VR. Powerful Visor feature, highly customizable.
 
-### Overlay Types:
-
 **Built-in overlays** - Created by Visor or Visor addons.
 
 They are limited in options, some of them don't even have options at all. For example: keyboard, hotbar, movementState
 
 **Custom overlays** - Created and fully controlled by you!
 
-They are based on overlay template - it is a foundation of custom overlay, providing its logic and customization options.
+Every custom overlay is based on overlay template - it is a foundation of custom overlay, providing its logic and customization options.
 
 ## Getting started
 
@@ -25,7 +23,7 @@ You should see this:
 <img width="410" height="332" alt="image" src="https://github.com/user-attachments/assets/282c6baf-1693-4425-bda9-20df197b8553" />
 
 1. **List of overlays available** (depends on filters applied)
-2. **Search text box and Filters button**
+2. **Search text box and Filters button** - Useful in case you have many overlays
 3. **Info about selected overlay** - Its name, addon which handles its logic, identifier, template name (if custom overlay), overlay icon, description
 4. **Edit options** - here you can select options to modify, loadDefaults (defaults are delivered from template or built-in overlay). If it is a custom overlay, you can delete it. When you finished editing options, **don't forget to click "Save"**!!
 
@@ -33,6 +31,19 @@ You should see this:
  * Open **VR Settings**.
  * Click on **Setup Overlays**. (Right side of VR Settings)
  * Click on **Create Overlay** tab.
+
+You should see this:
+
+<img width="463" height="397" alt="image" src="https://github.com/user-attachments/assets/95f8d96c-916b-4689-974d-d16193ec2bbf" />
+<img width="463" height="397" alt="image" src="https://github.com/user-attachments/assets/a287a125-9f25-4cfd-bbed-006027727c4c" />
+
+1. Type Overly Id
+2. Type Overlay Name
+3. Type Overlay Description (Optional)
+4. Specify Overlay icon (Optional)
+5. Select Overlay template
+6. Create and finish
+
 
 ## Overlays Overview
 Visor features both built-in overlays and support for custom user created overlays.
