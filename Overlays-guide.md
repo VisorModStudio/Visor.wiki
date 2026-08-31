@@ -25,7 +25,7 @@ You should see this:
 1. **List of overlays available** (depends on filters applied)
 2. **Search text box and Filters button** - Useful in case you have many overlays
 3. **Info about selected overlay** - Its name, addon which handles its logic, identifier, template name (if custom overlay), overlay icon, description
-4. **Edit options** - here you can select options to modify, loadDefaults (defaults are delivered from template or built-in overlay). If it is a custom overlay, you can delete it. When you finished editing options, **don't forget to click "Save"**!!
+4. **Edit options** - here you can select options to modify, loadDefaults (defaults are delivered from template or built-in overlay). If it is a custom overlay, you can delete it. **When you finished editing options, don't forget to click "Save"**!!
 
 ### Creating new overlays
  * Open **VR Settings**.
