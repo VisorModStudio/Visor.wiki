@@ -81,3 +81,8 @@ If problem is not resolved:
 If you know the solution for Linux, let us know, we will add it here
 
 ----
+
+
+## Issue: "My game crash when I try to open any menu with inventory"
+
+**The most common cause is a mismatch between Visor and VisorEssentials. Update VisorEssentials to match Visor version!**
