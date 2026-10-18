@@ -1,14 +1,14 @@
 ### Simple templates:
 
-Fabric-only: [VisorAddonFabric](https://github.com/VisorModStudio/VisorAddonFabric)
+[Fabric-only](https://github.com/VisorModStudio/VisorAddonFabric)
 
-Forge-only: [VisorAddonForge](https://github.com/VisorModStudio/VisorAddonForge)
+[Forge-only](https://github.com/VisorModStudio/VisorAddonForge)
 
-MeoForge-only: [VisorAddonNeoforge](https://github.com/VisorModStudio/VisorAddonNeoforge)
+[MeoForge-only](https://github.com/VisorModStudio/VisorAddonNeoforge)
 
-Multi-platform: [VisorAddonMultiplatform](https://github.com/VisorModStudio/VisorAddonMultiplatform)
+[Multi-platform](https://github.com/VisorModStudio/VisorAddonMultiplatform)
 
-Multi-version + Multi-platform: [VisorAddonMultiversion](https://github.com/VisorModStudio/VisorAddonMultiversion)
+[Multi-version + Multi-platform](https://github.com/VisorModStudio/VisorAddonMultiversion)
  
 
 ### Addons of our team:
